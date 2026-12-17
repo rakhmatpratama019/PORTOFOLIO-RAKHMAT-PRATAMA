@@ -4,9 +4,9 @@ document.documentElement.classList.add('js');
 const LINKS=[
  {n:"Email",u:"mailto:rakhmatpratama019@gmail.com",i:"M2 5h20v14H2zM2 6l10 7 10-7"},
  {n:"Instagram",u:"https://instagram.com/rakhmatpratama019",i:"M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5a5 5 0 100 10 5 5 0 000-10zm5.5-2a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"},
- {n:"LinkedIn",u:"https://www.linkedin.com/in/ISI-USERNAME-LINKEDIN",i:"M4 9h4v12H4zM6 3a2 2 0 110 4 2 2 0 010-4zm5 6h4v2c.6-1.2 2-2.3 4-2.3 4 0 5 2.6 5 6.3V21h-4v-5.5c0-1.6-.3-3-2-3s-3 1.2-3 3V21h-4z"},
- {n:"TikTok",u:"https://www.tiktok.com/@ISI-USERNAME-TIKTOK",i:"M16 2h3a5 5 0 004 4v3a8 8 0 01-4-1.2V15a7 7 0 11-7-7v3.5a3.5 3.5 0 103.5 3.5V2z"},
- {n:"GitHub",u:"https://github.com/ISI-USERNAME-GITHUB",i:"M9 7l-5 5 5 5M15 7l5 5-5 5M13.500 4l-3 16"},
+ {n:"LinkedIn",u:"https://www.linkedin.com/in/rakhmatpratama019/",i:"M4 9h4v12H4zM6 3a2 2 0 110 4 2 2 0 010-4zm5 6h4v2c.6-1.2 2-2.3 4-2.3 4 0 5 2.6 5 6.3V21h-4v-5.5c0-1.6-.3-3-2-3s-3 1.2-3 3V21h-4z"},
+ {n:"TikTok",u:"https://www.tiktok.com/rakhmatpratama1",i:"M16 2h3a5 5 0 004 4v3a8 8 0 01-4-1.2V15a7 7 0 11-7-7v3.5a3.5 3.5 0 103.5 3.5V2z"},
+ {n:"GitHub",u:"https://github.com/rakhmatpratama019",i:"M9 7l-5 5 5 5M15 7l5 5-5 5M13.500 4l-3 16"},
  {n:"WhatsApp",u:"https://wa.me/6283805347567",i:"M12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm5 13.500c-.2.600-1.200 1.100-1.700 1.200-.4.100-1 .1-1.600-.1-3-1.100-5-4.200-5.200-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.600-.3.800-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.300 2.500 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l1.800.9c.3.100.5.200.5.300.1.300.1.800-.1 1.300z"}
 ];
 const EXP={
