@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakhmat Pratama — Portofolio</title>
+<meta name="description" content="Portofolio Rakhmat Pratama, mahasiswa S1 Informatika Telkom University Purwokerto: pengembangan perangkat lunak, organisasi, dan pengabdian masyarakat.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<nav>
+  <a href="#hero" class="logo">rakhmat<b>.</b>dev</a>
+  <ul id="menu">
+    <li><a href="#about">Tentang</a></li><li><a href="#pendidikan">Pendidikan</a></li>
+    <li><a href="#pengalaman">Pengalaman</a></li><li><a href="#skill">Skill</a></li>
+    <li><a href="#sertifikat">Sertifikasi</a></li><li><a href="#prestasi">Prestasi</a></li>
+    <li><a href="#galeri">Galeri</a></li><li><a href="#kontak">Kontak</a></li>
+  </ul>
+  <button id="burger" aria-label="Buka menu">☰</button>
+</nav>
+
+<main>
+<section id="hero">
+  <div>
+    <p class="hi">Halo, saya</p>
+    <h1 id="name">Rakhmat<br>Pratama</h1>
+    <p class="role"><span id="typed">Software Developer</span><i></i></p>
+    <p class="lead">Mahasiswa S1 Informatika Telkom University Purwokerto (IPK 3,9) yang suka membangun perangkat lunak, memimpin kegiatan, dan menggerakkan komunitas.</p>
+    <div class="btns">
+      <a class="btn p" href="#pengalaman">Lihat pengalaman</a>
+      <a class="btn" href="#kontak">Hubungi saya</a>
+    </div>
+  </div>
+  <!-- GANTI FOTO: taruh file di folder assets/ lalu ubah src di bawah -->
+  <div class="photo" id="photo"><span class="ph"><b>FOTO PROFIL</b>ganti file<br><code>assets/foto-profil.jpg</code></span>
+    <img src="assets/foto-profil.jpg" alt="Foto Rakhmat Pratama" onerror="this.style.display='none'"></div>
+  <span class="scroll">Gulir ke bawah ↓</span>
+</section>
+
+<section id="about">
+  <h2 class="rv">Tentang saya</h2>
+  <p class="sub rv">Terbiasa bekerja sendiri maupun tim, dengan semangat belajar tinggi untuk memberi kontribusi positif di kegiatan akademik dan non-akademik.</p>
+  <div class="grid">
+    <div class="card rv"><h3>Pengembangan perangkat lunak</h3><p class="meta">Golang, Java, MySQL, HTML &amp; CSS</p><p style="color:#c4cbe4;font-size:.92rem">Lulusan SMK PPLG, juara 1 LKS IT Software Solution for Business tingkat Kabupaten Purbalingga, dan bersertifikat BNSP Junior Programmer.</p></div>
+    <div class="card rv"><h3>Organisasi &amp; kepemimpinan</h3><p class="meta">HMIF, Satria Muda, Paskibra, Pramuka</p><p style="color:#c4cbe4;font-size:.92rem">Pernah menjadi Ketua Pelaksana, Koordinator Acara, Sekretaris, dan Bendahara di berbagai organisasi dan kepanitiaan.</p></div>
+    <div class="card rv"><h3>Pengabdian masyarakat</h3><p class="meta">Pencegahan stunting &amp; pemberdayaan</p><p style="color:#c4cbe4;font-size:.92rem">Terlibat langsung bersama dosen dan mahasiswa dalam program kesehatan, IoT, dan pendidikan di Purwokerto.</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat rv"><b data-n="3.9" data-d="1">0</b><span>IPK dari 4,00</span></div>
+    <div class="stat rv"><b data-n="20" data-s="+">0</b><span>Kepanitiaan</span></div>
+    <div class="stat rv"><b data-n="4">0</b><span>Program pengabdian</span></div>
+    <div class="stat rv"><b data-n="9" data-s="+">0</b><span>Prestasi &amp; penghargaan</span></div>
+    <div class="stat rv"><b data-n="348">0</b><span>Total poin TAK</span></div>
+  </div>
+</section>
+
+<section id="pendidikan">
+  <h2 class="rv">Pendidikan</h2>
+  <p class="sub rv">Dari rekayasa perangkat lunak di SMK hingga informatika di perguruan tinggi.</p>
+  <div class="tl">
+    <div class="it rv"><span class="tag">2025 – sekarang</span><h3>S1 Informatika, Telkom University</h3><p class="meta">Kampus Purwokerto · IPK 3,9/4,00 · Penerima KIP-Kuliah</p>
+      <ul style="color:#c4cbe4;padding-left:18px;font-size:.92rem"><li>Aktif di organisasi, kepanitiaan, dan pelatihan pengembangan kompetensi.</li><li>Berpartisipasi dalam pengabdian kepada masyarakat bersama dosen dan mahasiswa.</li></ul></div>
+    <div class="it rv"><span class="tag r">2022 – 2025</span><h3>SMK Negeri 2 Purbalingga</h3><p class="meta">Pengembangan Perangkat Lunak dan Gim (PPLG) · Siswa Eligible</p>
+      <ul style="color:#c4cbe4;padding-left:18px;font-size:.92rem"><li>Mempelajari pemrograman, basis data, dan teknologi web.</li><li>Aktif di organisasi sekolah, kompetisi, dan pengembangan diri.</li></ul></div>
+  </div>
+</section>
+
+<section id="pengalaman">
+  <h2 class="rv">Pengalaman</h2>
+  <p class="sub rv">Organisasi, kepanitiaan, pengabdian masyarakat, serta kompetisi dan karya. Pilih kategori di bawah.</p>
+  <div class="tabs" id="tabs" role="tablist"><button role="tab" class="on">Organisasi (4)</button><button role="tab">Kepanitiaan (16)</button><button role="tab">Pengabdian (4)</button><button role="tab">Kompetisi &amp; Karya (6)</button></div>
+  <div class="grid" id="exp"><article class="card rv seen tl8"><span class="tag ">2026 – sekarang</span><h3>Pengurus Harian (Administrasi)</h3><p class="meta">Satria Muda Universitas Telkom</p><ul><li>Mengelola administrasi, pengarsipan, dan surat-menyurat.</li><li>Menyusun laporan kegiatan dan dokumentasi secara sistematis.</li><li>Mendukung koordinasi internal program kerja.</li></ul></article><article class="card rv seen tl8"><span class="tag ">2026 – sekarang</span><h3>Staff External Relations &amp; Advocacy</h3><p class="meta">HMIF Telkom University Purwokerto</p><ul><li>Membangun hubungan dengan organisasi mahasiswa, komunitas, dan mitra.</li><li>Mendukung program advokasi mahasiswa dan jejaring eksternal.</li><li>Perwakilan HMIF di jaringan PERMIKOMNAS Wilayah VII Jawa Tengah.</li></ul></article><article class="card rv seen tl8"><span class="tag ">2023 – 2025</span><h3>Sekretaris Paskibra</h3><p class="meta">SMK Negeri 2 Purbalingga</p><ul><li>Mengelola administrasi, rapat, dan agenda kegiatan.</li><li>Mengatur jadwal latihan dan koordinasi kegiatan.</li><li>Mendukung pembinaan anggota dan upacara resmi sekolah.</li></ul></article><article class="card rv seen tl8"><span class="tag ">2023 – 2024</span><h3>Bendahara Pramuka</h3><p class="meta">SMK Negeri 2 Purbalingga</p><ul><li>Mengelola anggaran dan administrasi keuangan.</li><li>Menyusun laporan pemasukan dan pengeluaran berkala.</li><li>Terlibat di Dewan Kerja Ranting dan kegiatan tingkat kecamatan serta kabupaten.</li></ul></article></div>
+</section>
+
+<section id="skill">
+  <h2 class="rv">Skill &amp; kompetensi</h2>
+  <p class="sub rv">Kemampuan teknis dan non-teknis yang saya bawa ke setiap tim.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:34px">
+    <div class="rv" id="bars"><h3 style="margin-bottom:16px">Teknis</h3></div>
+    <div class="rv"><h3 style="margin-bottom:16px">Alat bantu</h3><div class="chips" id="tools"><span>Microsoft Word</span><span>Excel</span><span>PowerPoint</span><span>Google Docs</span><span>Sheets</span><span>Slides</span><span>Forms</span><span>Python (dasar)</span><span>Canva</span><span>Manajemen dokumen</span><span>Publikasi konten</span></div>
+      <h3 style="margin:28px 0 16px">Soft skill</h3><div class="chips" id="soft"><span>Kepemimpinan</span><span>Komunikasi &amp; humas</span><span>Manajemen acara</span><span>Kerja tim</span><span>Pemecahan masalah</span><span>Adaptif</span></div></div>
+  </div>
+</section>
+
+<section id="sertifikat">
+  <h2 class="rv">Pelatihan &amp; sertifikasi</h2>
+  <p class="sub rv">Belajar terus, dari sertifikasi nasional sampai literasi AI.</p>
+  <div class="grid" id="certs"><article class="card rv seen tl8"><h3>Sertifikasi BNSP Junior Programmer</h3><p class="meta">BNSP · 2025 – 2027</p><p style="color:#c4cbe4;font-size:.92rem">Kompetensi nasional di bidang pemrograman dan pengembangan aplikasi.</p></article><article class="card rv seen tl8"><h3>Google AI Essentials</h3><p class="meta">Google &amp; Coursera (GCC x Telkom) · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Dasar AI dan Generative AI untuk produktivitas.</p></article><article class="card rv seen tl8"><h3>Google People Management Essentials</h3><p class="meta">Google &amp; Coursera (GCC x Telkom) · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Dasar manajemen tim, komunikasi, dan kepemimpinan.</p></article><article class="card rv seen tl8"><h3>Google UX Design Professional Certificate</h3><p class="meta">Google · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Dasar riset pengguna, wireframe, dan prototipe desain antarmuka.</p></article><article class="card rv seen tl8"><h3>Google Career Certificate: AI Specialization</h3><p class="meta">Google · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Program AI Specialization Batch 1 tahun 2026.</p></article><article class="card rv seen tl8"><h3>Samsung Innovation Campus Batch 8</h3><p class="meta">Samsung · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Stage 1 Code Kickstart: dasar pemrograman Python.</p></article><article class="card rv seen tl8"><h3>AI Ready ASEAN</h3><p class="meta">ASEAN Foundation · 2026</p><p style="color:#c4cbe4;font-size:.92rem">Literasi AI dan pemanfaatannya secara etis.</p></article><article class="card rv seen tl8"><h3>Pelatihan Pengembangan Karakter Mahasiswa</h3><p class="meta">Telkom University · 2025</p><p style="color:#c4cbe4;font-size:.92rem">Kepemimpinan, kerja sama, dan nilai kemahasiswaan.</p></article></div>
+</section>
+
+<section id="prestasi">
+  <h2 class="rv">Prestasi</h2>
+  <p class="sub rv">Dari olimpiade matematika hingga kompetisi data science nasional.</p>
+  <div class="grid" id="ach"><article class="card rv seen tl8"><span class="tag r">🥇 Juara</span><h3>Juara 1 LKS Kabupaten Purbalingga</h3><p class="meta">IT Software Solution for Business · 2025</p></article><article class="card rv seen tl8"><span class="tag r">🥇 Juara</span><h3>Medali Emas Top Student Olympiad</h3><p class="meta">Matematika, UGM · 2024</p></article><article class="card rv seen tl8"><span class="tag r">🥇 Juara</span><h3>Medali Emas Padjadjaran Science Olympiad</h3><p class="meta">Matematika, UNPAD · 2024</p></article><article class="card rv seen tl8"><span class="tag ">Penghargaan</span><h3>Top 5 Finalist GEMATIK V Data Science</h3><p class="meta">Universitas Teknokrat Indonesia · 2025</p></article><article class="card rv seen tl8"><span class="tag ">Penghargaan</span><h3>Finalis Duta Generasi Emas Indonesia</h3><p class="meta">Provinsi Jawa Tengah · 2025</p></article><article class="card rv seen tl8"><span class="tag ">Penghargaan</span><h3>Top PKM Penerapan IPTEK</h3><p class="meta">Telkom University Purwokerto · 2025</p></article><article class="card rv seen tl8"><span class="tag ">Penghargaan</span><h3>Juara 2 Cerdas Cermat Islami</h3><p class="meta">Sentral Kerohanian Islam Telkom University · 2026</p></article><article class="card rv seen tl8"><span class="tag ">Penghargaan</span><h3>Awardee KIP-Kuliah</h3><p class="meta">Telkom University · 2025 – sekarang</p></article></div>
+</section>
+
+<section id="galeri">
+  <h2 class="rv">Galeri</h2>
+  <p class="sub rv">Tempat dokumentasi kegiatan. Taruh foto di folder <code>assets/</code> dan ganti nama file di <code>index.html</code>.</p>
+  <div class="gal" id="gal"><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-1.jpg</code></span><img src="assets/galeri-1.jpg" alt="Studi Banding HMIF" loading="lazy" onerror="this.style.display='none'"><figcaption>Studi Banding HMIF</figcaption></figure><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-2.jpg</code></span><img src="assets/galeri-2.jpg" alt="Kunjungan Industri" loading="lazy" onerror="this.style.display='none'"><figcaption>Kunjungan Industri</figcaption></figure><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-3.jpg</code></span><img src="assets/galeri-3.jpg" alt="Pengabdian masyarakat" loading="lazy" onerror="this.style.display='none'"><figcaption>Pengabdian masyarakat</figcaption></figure><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-4.jpg</code></span><img src="assets/galeri-4.jpg" alt="Lomba LKS" loading="lazy" onerror="this.style.display='none'"><figcaption>Lomba LKS</figcaption></figure><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-5.jpg</code></span><img src="assets/galeri-5.jpg" alt="Organisasi" loading="lazy" onerror="this.style.display='none'"><figcaption>Organisasi</figcaption></figure><figure class="rv seen"><span class="ph"><b>FOTO KOSONG</b>ganti file<br><code>assets/galeri-6.jpg</code></span><img src="assets/galeri-6.jpg" alt="Relawan mengajar" loading="lazy" onerror="this.style.display='none'"><figcaption>Relawan mengajar</figcaption></figure></div>
+</section>
+
+<section id="kontak">
+  <h2 class="rv">Mari terhubung</h2>
+  <p class="sub rv">Terbuka untuk magang, kolaborasi proyek, dan kegiatan komunitas.</p>
+  <div class="soc rv" id="soc"><a href="mailto:rakhmatpratama019@gmail.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2 5h20v14H2zM2 6l10 7 10-7"></path></svg>Email</a><a href="https://instagram.com/rakhmatpratama019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5a5 5 0 100 10 5 5 0 000-10zm5.5-2a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"></path></svg>Instagram</a><a href="https://www.linkedin.com/in/ISI-USERNAME-LINKEDIN" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 9h4v12H4zM6 3a2 2 0 110 4 2 2 0 010-4zm5 6h4v2c.6-1.2 2-2.3 4-2.3 4 0 5 2.6 5 6.3V21h-4v-5.5c0-1.6-.3-3-2-3s-3 1.2-3 3V21h-4z"></path></svg>LinkedIn</a><a href="https://www.tiktok.com/@ISI-USERNAME-TIKTOK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16 2h3a5 5 0 004 4v3a8 8 0 01-4-1.2V15a7 7 0 11-7-7v3.5a3.5 3.5 0 103.5 3.5V2z"></path></svg>TikTok</a><a href="https://github.com/ISI-USERNAME-GITHUB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5M13.500 4l-3 16"></path></svg>GitHub</a><a href="https://wa.me/6283805347567" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.600 15L2 22l5.200-1.400A10 10 0 1012 2zm5 13.500c-.2.600-1.200 1.100-1.700 1.200-.4.100-1 .1-1.600-.1-3-1.100-5-4.200-5.200-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.600-.3.800-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.300 2.500 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l1.800.9c.3.100.5.200.5.300.1.300.1.800-.1 1.300z"></path></svg>WhatsApp</a></div>
+</section>
+</main>
+<footer>© 2026 Rakhmat Pratama · Dibuat dengan HTML, CSS, JavaScript &amp; Three.js</footer>
+
+<script src="js/three.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/scene.js"></script>
+</body>
+</html>
