@@ -76,7 +76,7 @@ const card=(h,m,body,tag)=>`<article class="card rv">${tag||''}<h3>${h}</h3><p c
 // nama huruf per huruf
 (()=>{const el=$('#name');el.innerHTML='';let k=0;["Rakhmat","Pratama"].forEach((w,wi)=>{if(wi)el.appendChild(document.createElement('br'));[...w].forEach(c=>{const s=document.createElement('span');s.textContent=c;s.style.animationDelay=(k*55)+'ms';s.style.color='hsl('+(185+k*13)+',92%,68%)';k++;s.setAttribute('aria-hidden','true');el.appendChild(s)})})})();
 // typing
-const roles=["Software Developer","Mahasiswa Informatika","Ketua Pelaksana","Relawan & Pengabdi Masyarakat"];
+const roles=["Software Developer","Mahasiswa S1 Informatika","Awardee Beasiswa KIP-Kuliah","Relawan & Pengabdian Masyarakat"];
 (()=>{let r=0,c=0,del=false;const t=$('#typed');if(reduce){t.textContent=roles[0];return}
  (function tick(){const w=roles[r];t.textContent=w.slice(0,c);if(!del&&c===w.length){del=true;return setTimeout(tick,1400)}
  if(del&&c===0){del=false;r=(r+1)%roles.length}c+=del?-1:1;setTimeout(tick,del?35:70)})()})();
